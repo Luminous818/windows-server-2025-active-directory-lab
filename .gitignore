@@ -1,0 +1,36 @@
+# Virtual machine disks, exports, saved state, and snapshots
+*.vdi
+*.vhd
+*.vhdx
+*.vmdk
+*.ova
+*.ovf
+*.sav
+*.vbox-prev
+*.vbox-tmp
+Snapshots/
+
+# Installer media is not part of this source repository
+*.iso
+
+# Local secrets, certificates, and private keys
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+
+# Logs, diagnostic exports, and generated reports may contain sensitive data
+*.evtx
+*.etl
+*.log
+*.dmp
+gpresult*.html
+dcdiag*.txt
+*-transcript.txt
+
+# Operating-system/editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
